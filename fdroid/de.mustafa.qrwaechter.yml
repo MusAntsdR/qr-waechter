@@ -1,0 +1,27 @@
+Categories:
+  - Security
+  - System
+License: MIT
+AuthorName: Mustafa
+WebSite: https://MusAntsdR.github.io/qr-waechter/
+SourceCode: https://github.com/MusAntsdR/qr-waechter
+IssueTracker: https://github.com/MusAntsdR/qr-waechter/issues
+Changelog: https://github.com/MusAntsdR/qr-waechter/releases
+
+AutoName: QR-Wächter
+
+RepoType: git
+Repo: https://github.com/MusAntsdR/qr-waechter.git
+
+Builds:
+  - versionName: 1.0.0
+    versionCode: 1
+    commit: v1.0.0
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 1.0.0
+CurrentVersionCode: 1

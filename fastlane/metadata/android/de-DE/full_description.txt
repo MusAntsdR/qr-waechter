@@ -1,0 +1,10 @@
+QR-Wächter prüft jeden QR-Code lokal auf deinem Smartphone, BEVOR ein Link im Browser geöffnet wird – komplett werbefrei, ohne Tracking und technisch ohne Internet-Berechtigung.
+
+Schutzfunktionen:
+• 0 Bytes Datenabfluss: Besitzt bewusst keine INTERNET-Berechtigung im Android-Manifest.
+• Phishing- & Marken-Schutz: Erkennt gefälschte Domains (z. B. Banken, PayPal, Paketdienste), @-URL-Tricks, direkte IP-Adressen und Homograph-/Punycode-Angriffe (xn--).
+• Blockade gefährlicher Schemata: Blockiert javascript:, data:, intent://, file:// sowie direkte .apk/.exe-Downloads.
+• Kurzlink-Warnung: Warnt vor verschleierten Weiterleitungen (bit.ly, tinyurl, qrco.de u. a.).
+• Automatische Tracking-Bereinigung: Entfernt utm_*, fbclid, gclid, msclkid und ähnliche Werbe-Tracker auf Wunsch vor dem Öffnen.
+• WLAN- & Aktions-Transparenz: Zeigt bei WIFI:-Codes Verschlüsselung und SSID klar an, bevor du etwas kopierst.
+• 100 % FOSS: Gebaut mit Kotlin, Jetpack Compose, CameraX und ZXing Core (keine Google Play Services).

@@ -1,0 +1,10 @@
+QR-Waechter inspects every QR code locally on your device BEFORE opening any link in your browser — 100% ad-free, tracker-free, and built without the Android INTERNET permission.
+
+Key security features:
+• Zero data leaks by design: No android.permission.INTERNET in AndroidManifest.xml.
+• Phishing & brand-impersonation detection: Flags deceptive domains, @-credential tricks, raw IP links, suspicious TLDs, and IDN/Punycode homograph attacks (xn--).
+• Dangerous URI blocker: Blocks javascript:, data:, intent://, file:// and warns on executable downloads (.apk, .exe, .msi, .scr).
+• URL shortener warning: Alerts you before following obscured short links (bit.ly, t.co, tinyurl, qrco.de, etc.).
+• Automatic tracker stripper: Removes utm_*, fbclid, gclid, msclkid, igshid and other tracking parameters before opening clean URLs.
+• Wi-Fi & action URI inspection: Clearly displays Wi-Fi encryption & SSID or tel:/mailto: targets without auto-executing anything.
+• 100% FOSS: Kotlin, Jetpack Compose, CameraX, and ZXing Core (zero Google Play Services).

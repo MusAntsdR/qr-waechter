@@ -1,0 +1,26 @@
+# Android / Gradle Build-Artefakte
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# STRENG GEHEIM: Niemals Keystores oder Zugangsdaten einchecken!
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+F-DROID_RELEASE_ANLEITUNG.md
+
+# Lokale Release-Binaries (gehören in GitHub Releases, nicht in den Quellcode-Baum)
+releases/*.apk
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+Erstes offizielles Release v1.0.0:
+- 100 % Offline QR-Scanner (CameraX + ZXing Core, keine INTERNET-Berechtigung)
+- Phishing-, Punycode-, @-Trick-, Kurzlink- und .apk/.exe-Gefahrenerkennung
+- Automatischer Tracking-Parameter-Cleaner (utm_*, fbclid, gclid u. v. m.)
+- Taschenlampe, manuelle Link-Prüfung & 2-Stufen-Warnung bei Hochrisiko-Links

@@ -1,0 +1,5 @@
+Initial public release v1.0.0:
+- 100% offline QR scanner (CameraX + ZXing Core, zero INTERNET permission)
+- Phishing, Punycode/IDN, shortener, and dangerous URI scheme protection
+- Built-in URL tracking parameter cleaner (utm_*, fbclid, gclid, etc.)
+- Torch toggle, manual URL security check, and 2-step danger confirmation
